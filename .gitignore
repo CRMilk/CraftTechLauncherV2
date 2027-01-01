@@ -1,0 +1,14 @@
+*.o
+*.exe
+*.a
+*.exp
+*.lnk
+*.obj
+*.bat
+
+CTLv2文档/
+.vscode/
+CTLv2beta/
+build/
+sdk/
+tools/
